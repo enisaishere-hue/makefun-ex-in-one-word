@@ -5,6 +5,8 @@ An ex, summed up in a single word: not angry, not bitter, just the
 plain verdict of a product past its date. One word, nothing else
 attached, and the whole relationship in it.
 
+A one-word verdict has to land on its own: no story, no context, just the date on the carton.
+
 Writes the verdict to entry.txt in the output directory, taken from
 MAKEFUN_OUTPUT_DIR (default /output) or from the first argument.
 """
